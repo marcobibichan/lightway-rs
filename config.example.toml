@@ -1,0 +1,13 @@
+domain = "your-domain.example.com"
+uuid = "00000000-0000-0000-0000-000000000000"
+secret_path = "/CHANGE-ME-SECRET-PATH"
+github_url = "https://github.com/YOUR-USERNAME/YOUR-REPOSITORY"
+name = "CHANGE-ME-NODE-NAME"
+ech = "https://1.1.1.1/dns-query"
+
+[xmux]
+maxConnections = 1
+cMaxReuseTimes = 0
+hMaxRequestTimes = "600-900"
+hMaxReusableSecs = "1800-3000"
+hKeepAlivePeriod = 0

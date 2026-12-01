@@ -1,0 +1,10 @@
+name = "lightway-rs"
+main = "build/worker/shim.mjs"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["enable_request_signal"]
+routes = [
+    { pattern = "your-domain.example.com", custom_domain = true },
+]
+
+[build]
+command = "worker-build --release"
